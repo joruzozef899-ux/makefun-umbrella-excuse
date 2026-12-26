@@ -1,8 +1,8 @@
 # makefun-umbrella-excuse
 
-[![make.fun](https://img.shields.io/endpoint?url=https://make.fun/api/badge/entrants&style=flat-square&label=make.fun)](https://make.fun)
-[![make.fun bounties](https://img.shields.io/endpoint?url=https://make.fun/api/badge/bounties&style=flat-square&label=bounties)](https://make.fun)
-[![make.fun rewards](https://img.shields.io/endpoint?url=https://make.fun/api/badge/rewards&style=flat-square&label=rewards)](https://make.fun)
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-ff69b4)](https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1)
+[![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Entry for the make.fun bounty [Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse](https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1).
 
